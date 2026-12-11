@@ -1,0 +1,135 @@
+{
+  "status": "completed",
+  "run_id": "uda-1670b122e9",
+  "mode": "complete",
+  "primary_table": "retail_orders_demo",
+  "diagnostic_quality_score": 99.48,
+  "insights_count": 10,
+  "charts_generated": 6,
+  "dashboard_html": "examples\\sample_outputs\\retail_demo\\reports\\dashboard.html",
+  "reports": {
+    "executive_report": {
+      "markdown": "examples\\sample_outputs\\retail_demo\\reports\\executive_report.md",
+      "html": "examples\\sample_outputs\\retail_demo\\reports\\executive_report.html",
+      "pdf": {
+        "status": "Unavailable — dependency/runtime limitation",
+        "reason": "reportlab is not installed in the active Python environment. Install with `pip install reportlab` to enable PDF export.",
+        "path": null
+      }
+    },
+    "technical_report": {
+      "markdown": "examples\\sample_outputs\\retail_demo\\reports\\technical_report.md",
+      "html": "examples\\sample_outputs\\retail_demo\\reports\\technical_report.html",
+      "pdf": {
+        "status": "Unavailable — dependency/runtime limitation",
+        "reason": "reportlab is not installed in the active Python environment. Install with `pip install reportlab` to enable PDF export.",
+        "path": null
+      }
+    },
+    "data_quality_report": {
+      "markdown": "examples\\sample_outputs\\retail_demo\\reports\\data_quality_report.md",
+      "html": "examples\\sample_outputs\\retail_demo\\reports\\data_quality_report.html",
+      "pdf": {
+        "status": "Unavailable — dependency/runtime limitation",
+        "reason": "reportlab is not installed in the active Python environment. Install with `pip install reportlab` to enable PDF export.",
+        "path": null
+      }
+    }
+  },
+  "excel_workbook": "examples\\sample_outputs\\retail_demo\\exports\\analysis_workbook.xlsx",
+  "excel_engine": "stdlib_ooxml_fallback",
+  "lineage_manifest": "examples\\sample_outputs\\retail_demo\\lineage_manifest.json",
+  "coverage_checklist": [
+    {
+      "module": "Module 1-2: Ingestion & Understanding",
+      "status": "Completed",
+      "reason": "Ingested 1 table(s) cleanly.",
+      "impact_on_conclusions": "None"
+    },
+    {
+      "module": "Module 14: Relationship Discovery & Integration",
+      "status": "Skipped — not applicable",
+      "reason": "Single table provided.",
+      "impact_on_conclusions": "None"
+    },
+    {
+      "module": "Module 19: Data Drift & Schema Monitoring",
+      "status": "Skipped — not applicable",
+      "reason": "Requires >= 2 snapshots/tables.",
+      "impact_on_conclusions": "None"
+    },
+    {
+      "module": "Module 3 & 15: Profiling & Data Dictionary",
+      "status": "Completed",
+      "reason": "Profiled 183 rows × 10 columns.",
+      "impact_on_conclusions": "None"
+    },
+    {
+      "module": "Module 4: Data Quality Assessment",
+      "status": "Completed",
+      "reason": "Diagnostic score: 99.48/100 (excellent).",
+      "impact_on_conclusions": "None"
+    },
+    {
+      "module": "Module 5: Advanced Data Cleaning",
+      "status": "Completed",
+      "reason": "Applied 8 audited steps; originals untouched.",
+      "impact_on_conclusions": "None"
+    },
+    {
+      "module": "Module 13: Transformation & Feature Engineering",
+      "status": "Completed",
+      "reason": "Applied 2 feature transformations.",
+      "impact_on_conclusions": "None"
+    },
+    {
+      "module": "Module 6 & 18: EDA & Automated Insight Discovery",
+      "status": "Completed",
+      "reason": "Discovered 10 ranked insights.",
+      "impact_on_conclusions": "None"
+    },
+    {
+      "module": "Module 7: Statistical Analysis",
+      "status": "Completed",
+      "reason": "Executed 15 hypothesis tests and 6 correlation tests.",
+      "impact_on_conclusions": "None"
+    },
+    {
+      "module": "Module 8 & 17: Advanced Analytics & Business Modules",
+      "status": "Completed",
+      "reason": "Clustering=completed, Predictive=completed.",
+      "impact_on_conclusions": "None"
+    },
+    {
+      "module": "Module 16: Time-Series Analytics",
+      "status": "Completed",
+      "reason": "Analyzed 180 periods.",
+      "impact_on_conclusions": "None"
+    },
+    {
+      "module": "Module 9: Visualization Engine",
+      "status": "Completed",
+      "reason": "Generated 6 validated PNG charts (pillow_raster_fallback).",
+      "impact_on_conclusions": "None"
+    },
+    {
+      "module": "Module 12 (PDF Export)",
+      "status": "Unavailable — dependency/runtime limitation",
+      "reason": "reportlab package not installed; Markdown, HTML, CSV, JSON, and XLSX reports generated instead.",
+      "impact_on_conclusions": "PDF deliverable unavailable without installing reportlab."
+    },
+    {
+      "module": "Module 10 & 12: BI Insights & Reports",
+      "status": "Completed",
+      "reason": "Generated Executive, Technical, and Data-Quality reports with 10 structured insights.",
+      "impact_on_conclusions": "None"
+    },
+    {
+      "module": "Module 11 & 20: Validation & Reproducibility Lineage",
+      "status": "Completed",
+      "reason": "Validated 17 exported artifacts with SHA-256 hashes.",
+      "impact_on_conclusions": "None"
+    }
+  ],
+  "validation_passed": true
+}

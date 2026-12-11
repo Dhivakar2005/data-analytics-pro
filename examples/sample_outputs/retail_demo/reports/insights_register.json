@@ -1,0 +1,102 @@
+[
+  {
+    "category": "relationship",
+    "finding": "Strong positive association observed between 'revenue' and 'calc_profit'.",
+    "evidence": "Pearson r=0.9742, Spearman rho=0.81 across n=173 paired records.",
+    "metric_and_denominator": "r=0.9742 (n=173)",
+    "interpretation": "Values of the two measures move together consistently across observed records.",
+    "implication": "Relevant to e commerce performance monitoring and segmentation.",
+    "recommendation": "Validate whether observed pattern persists across sub-cohorts or operational controls before intervening.",
+    "limitation": "Correlation reflects observational co-movement only; does not establish causation and may reflect confounding."
+  },
+  {
+    "category": "relationship",
+    "finding": "Strong positive association observed between 'order_date__month' and 'order_date__quarter'.",
+    "evidence": "Pearson r=0.9712, Spearman rho=0.9716 across n=180 paired records.",
+    "metric_and_denominator": "r=0.9712 (n=180)",
+    "interpretation": "Values of the two measures move together consistently across observed records.",
+    "implication": "Relevant to e commerce performance monitoring and segmentation.",
+    "recommendation": "Validate whether observed pattern persists across sub-cohorts or operational controls before intervening.",
+    "limitation": "Correlation reflects observational co-movement only; does not establish causation and may reflect confounding."
+  },
+  {
+    "category": "relationship",
+    "finding": "Strong positive association observed between 'revenue' and 'cost'.",
+    "evidence": "Pearson r=0.3298, Spearman rho=0.9061 across n=173 paired records.",
+    "metric_and_denominator": "r=0.3298 (n=173)",
+    "interpretation": "Values of the two measures move together consistently across observed records.",
+    "implication": "Relevant to e commerce performance monitoring and segmentation.",
+    "recommendation": "Validate whether observed pattern persists across sub-cohorts or operational controls before intervening.",
+    "limitation": "Correlation reflects observational co-movement only; does not establish causation and may reflect confounding."
+  },
+  {
+    "category": "relationship",
+    "finding": "Strong positive association observed between 'calc_profit' and 'calc_margin_pct'.",
+    "evidence": "Pearson r=0.6452, Spearman rho=0.5402 across n=173 paired records.",
+    "metric_and_denominator": "r=0.6452 (n=173)",
+    "interpretation": "Values of the two measures move together consistently across observed records.",
+    "implication": "Relevant to e commerce performance monitoring and segmentation.",
+    "recommendation": "Validate whether observed pattern persists across sub-cohorts or operational controls before intervening.",
+    "limitation": "Correlation reflects observational co-movement only; does not establish causation and may reflect confounding."
+  },
+  {
+    "category": "relationship",
+    "finding": "Strong positive association observed between 'revenue' and 'calc_margin_pct'.",
+    "evidence": "Pearson r=0.5416, Spearman rho=-0.0038 across n=173 paired records.",
+    "metric_and_denominator": "r=0.5416 (n=173)",
+    "interpretation": "Values of the two measures move together consistently across observed records.",
+    "implication": "Relevant to e commerce performance monitoring and segmentation.",
+    "recommendation": "Validate whether observed pattern persists across sub-cohorts or operational controls before intervening.",
+    "limitation": "Correlation reflects observational co-movement only; does not establish causation and may reflect confounding."
+  },
+  {
+    "category": "segment_difference",
+    "finding": "'revenue' varies substantially across 'region' segments.",
+    "evidence": "Highest group 'North' mean=289.11 (n=60) vs. lowest 'South' mean=189.28 (n=45).",
+    "metric_and_denominator": "Group means over n=175 total records",
+    "interpretation": "Segment 'North' outperforms 'South' on average revenue.",
+    "implication": "Relevant to e commerce performance monitoring and segmentation.",
+    "recommendation": "Validate whether observed pattern persists across sub-cohorts or operational controls before intervening.",
+    "limitation": "Unadjusted group comparison; differences may reflect segment mix, outliers, or unmeasured covariates."
+  },
+  {
+    "category": "statistical_difference",
+    "finding": "Statistically significant difference detected for 'revenue' using Kruskal-Wallis H test (non-parametric).",
+    "evidence": "Statistic=77.9555, raw p=0.000000, BH-FDR p=0.000000, epsilon_squared=0.43833652403526424.",
+    "metric_and_denominator": "Sample sizes: {'North': 60, 'East': 45, 'South': 45, 'West': 25}",
+    "interpretation": "Observed difference is unlikely under the null hypothesis alone after multiple-testing adjustment.",
+    "implication": "Evaluate practical effect size alongside statistical significance before operational changes.",
+    "recommendation": "Review confounding variables and consider controlled validation if actionable.",
+    "limitation": "Observational hypothesis test cannot establish causality."
+  },
+  {
+    "category": "statistical_difference",
+    "finding": "Statistically significant difference detected for 'cost' using One-way ANOVA.",
+    "evidence": "Statistic=43.2807, raw p=0.000000, BH-FDR p=0.000000, eta_squared=0.4273339252189232.",
+    "metric_and_denominator": "Sample sizes: {'North': 62, 'South': 47, 'East': 45, 'West': 24}",
+    "interpretation": "Observed difference is unlikely under the null hypothesis alone after multiple-testing adjustment.",
+    "implication": "Evaluate practical effect size alongside statistical significance before operational changes.",
+    "recommendation": "Review confounding variables and consider controlled validation if actionable.",
+    "limitation": "Observational hypothesis test cannot establish causality."
+  },
+  {
+    "category": "concentration_pareto",
+    "finding": "Top 3 of 4 'region' categories drive ~80% of total 'units'.",
+    "evidence": "Top 20% categories account for 35.41% of total 771.00.",
+    "metric_and_denominator": "3/4 categories",
+    "interpretation": "Outcome volume is concentrated rather than uniformly distributed across segments.",
+    "implication": "Prioritizing top-tier segments yields disproportionate analytical leverage, while single-segment concentration creates risk.",
+    "recommendation": "Monitor top-segment retention and diversification separately.",
+    "limitation": "Reflects gross aggregate share without cost-to-serve or margin weighting unless separately modeled."
+  },
+  {
+    "category": "time_series_dynamics",
+    "finding": "'units' shows a linear trend slope of +0.004 per period over 180 periods.",
+    "evidence": "Trend R²=0.013 (p=0.1287); holdout Holt RMSE=4.236 vs naive RMSE=3.2146.",
+    "metric_and_denominator": "180 time periods (2025-01-01 to 2025-12-25)",
+    "interpretation": "Captures directional movement across observed chronological windows.",
+    "implication": "Useful for short-horizon baseline planning within reported uncertainty bounds.",
+    "recommendation": "Use the 95% prediction interval rather than point forecasts alone and monitor irregular gaps.",
+    "limitation": "Forecast intervals widen with horizon and assume trend persistence; irregular gaps or short history reduce reliability."
+  }
+]

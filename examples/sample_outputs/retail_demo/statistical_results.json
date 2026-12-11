@@ -1,0 +1,550 @@
+{
+  "table_name": "retail_orders_demo",
+  "alpha": 0.05,
+  "multiple_testing_method": "Benjamini-Hochberg FDR across executed hypothesis tests",
+  "hypothesis_tests": [
+    {
+      "comparison_type": "multi_group",
+      "metric": "units",
+      "sample_sizes": {
+        "North": 62,
+        "South": 47,
+        "East": 46,
+        "West": 25
+      },
+      "assumptions": {
+        "all_groups_normal": false,
+        "levene_p": 0.4226766
+      },
+      "test_selected": "Kruskal-Wallis H test (non-parametric)",
+      "selection_rationale": "Normality or homogeneity of variance assumption not met across all groups; selected Kruskal-Wallis.",
+      "statistic": 1.38411524,
+      "p_value": 0.70926239,
+      "significant_at_alpha": false,
+      "effect_size_name": "epsilon_squared",
+      "effect_size": 0.0,
+      "p_value_fdr_bh": 0.966281,
+      "significant_after_fdr": false
+    },
+    {
+      "comparison_type": "multi_group",
+      "metric": "revenue",
+      "sample_sizes": {
+        "North": 60,
+        "East": 45,
+        "South": 45,
+        "West": 25
+      },
+      "assumptions": {
+        "all_groups_normal": false,
+        "levene_p": 0.56434856
+      },
+      "test_selected": "Kruskal-Wallis H test (non-parametric)",
+      "selection_rationale": "Normality or homogeneity of variance assumption not met across all groups; selected Kruskal-Wallis.",
+      "statistic": 77.95554561,
+      "p_value": 0.0,
+      "significant_at_alpha": true,
+      "effect_size_name": "epsilon_squared",
+      "effect_size": 0.43833652,
+      "p_value_fdr_bh": 0.0,
+      "significant_after_fdr": true
+    },
+    {
+      "comparison_type": "multi_group",
+      "metric": "cost",
+      "sample_sizes": {
+        "North": 62,
+        "South": 47,
+        "East": 45,
+        "West": 24
+      },
+      "assumptions": {
+        "all_groups_normal": true,
+        "levene_p": 0.7327276
+      },
+      "test_selected": "One-way ANOVA",
+      "selection_rationale": "All groups pass normality and Levene's homogeneity-of-variance test.",
+      "statistic": 43.28066347,
+      "p_value": 0.0,
+      "significant_at_alpha": true,
+      "effect_size_name": "eta_squared",
+      "effect_size": 0.42733393,
+      "p_value_fdr_bh": 0.0,
+      "significant_after_fdr": true
+    },
+    {
+      "comparison_type": "multi_group",
+      "metric": "order_date__month",
+      "sample_sizes": {
+        "North": 62,
+        "South": 47,
+        "East": 46,
+        "West": 25
+      },
+      "assumptions": {
+        "all_groups_normal": false,
+        "levene_p": 0.89755396
+      },
+      "test_selected": "Kruskal-Wallis H test (non-parametric)",
+      "selection_rationale": "Normality or homogeneity of variance assumption not met across all groups; selected Kruskal-Wallis.",
+      "statistic": 3.10619962,
+      "p_value": 0.37553935,
+      "significant_at_alpha": false,
+      "effect_size_name": "epsilon_squared",
+      "effect_size": 0.00060341,
+      "p_value_fdr_bh": 0.762998,
+      "significant_after_fdr": false
+    },
+    {
+      "comparison_type": "multi_group",
+      "metric": "units",
+      "sample_sizes": {
+        "Web": 86,
+        "MobileApp": 58,
+        "RetailStore": 36
+      },
+      "assumptions": {
+        "all_groups_normal": false,
+        "levene_p": 0.58712435
+      },
+      "test_selected": "Kruskal-Wallis H test (non-parametric)",
+      "selection_rationale": "Normality or homogeneity of variance assumption not met across all groups; selected Kruskal-Wallis.",
+      "statistic": 3.78862826,
+      "p_value": 0.15042147,
+      "significant_at_alpha": false,
+      "effect_size_name": "epsilon_squared",
+      "effect_size": 0.01010524,
+      "p_value_fdr_bh": 0.451264,
+      "significant_after_fdr": false
+    },
+    {
+      "comparison_type": "multi_group",
+      "metric": "revenue",
+      "sample_sizes": {
+        "Web": 83,
+        "MobileApp": 57,
+        "RetailStore": 35
+      },
+      "assumptions": {
+        "all_groups_normal": false,
+        "levene_p": 0.65255854
+      },
+      "test_selected": "Kruskal-Wallis H test (non-parametric)",
+      "selection_rationale": "Normality or homogeneity of variance assumption not met across all groups; selected Kruskal-Wallis.",
+      "statistic": 0.64412454,
+      "p_value": 0.72465307,
+      "significant_at_alpha": false,
+      "effect_size_name": "epsilon_squared",
+      "effect_size": 0.0,
+      "p_value_fdr_bh": 0.966281,
+      "significant_after_fdr": false
+    },
+    {
+      "comparison_type": "multi_group",
+      "metric": "cost",
+      "sample_sizes": {
+        "Web": 85,
+        "MobileApp": 58,
+        "RetailStore": 35
+      },
+      "assumptions": {
+        "all_groups_normal": false,
+        "levene_p": 0.57125411
+      },
+      "test_selected": "Kruskal-Wallis H test (non-parametric)",
+      "selection_rationale": "Normality or homogeneity of variance assumption not met across all groups; selected Kruskal-Wallis.",
+      "statistic": 1.62464717,
+      "p_value": 0.4438256,
+      "significant_at_alpha": false,
+      "effect_size_name": "epsilon_squared",
+      "effect_size": 0.0,
+      "p_value_fdr_bh": 0.762998,
+      "significant_after_fdr": false
+    },
+    {
+      "comparison_type": "multi_group",
+      "metric": "order_date__month",
+      "sample_sizes": {
+        "Web": 86,
+        "MobileApp": 58,
+        "RetailStore": 36
+      },
+      "assumptions": {
+        "all_groups_normal": false,
+        "levene_p": 0.4578261
+      },
+      "test_selected": "Kruskal-Wallis H test (non-parametric)",
+      "selection_rationale": "Normality or homogeneity of variance assumption not met across all groups; selected Kruskal-Wallis.",
+      "statistic": 0.49867984,
+      "p_value": 0.77931502,
+      "significant_at_alpha": false,
+      "effect_size_name": "epsilon_squared",
+      "effect_size": 0.0,
+      "p_value_fdr_bh": 0.966281,
+      "significant_after_fdr": false
+    },
+    {
+      "comparison_type": "two_group",
+      "metric": "units",
+      "groups": [
+        "0",
+        "1"
+      ],
+      "sample_sizes": {
+        "0": 158,
+        "1": 22
+      },
+      "group_means": {
+        "0": 4.29113924,
+        "1": 4.22727273
+      },
+      "group_medians": {
+        "0": 4.0,
+        "1": 4.5
+      },
+      "assumptions": {
+        "normality_group1": {
+          "test": "shapiro_wilk",
+          "n": 158,
+          "statistic": 0.92036803,
+          "p_value": 1.2e-07,
+          "normal_assumed": false
+        },
+        "normality_group2": {
+          "test": "shapiro_wilk",
+          "n": 22,
+          "statistic": 0.86108273,
+          "p_value": 0.00536512,
+          "normal_assumed": false
+        },
+        "levene_p": 0.09505455,
+        "equal_variance_assumed": true
+      },
+      "test_selected": "Mann-Whitney U test (non-parametric)",
+      "selection_rationale": "Normality assumption violated in at least one group (or small sample); selected non-parametric Mann-Whitney U test.",
+      "statistic": 1750.5,
+      "p_value": 0.95772565,
+      "significant_at_alpha": false,
+      "effect_size_name": "rank_biserial_r",
+      "effect_size": -0.00719217,
+      "mean_diff_95ci": [
+        -1.0057,
+        1.1334
+      ],
+      "p_value_note": "p-value is the probability of observing a statistic at least this extreme assuming the null hypothesis of no group difference is true (NOT the probability the null is true).",
+      "p_value_fdr_bh": 0.966281,
+      "significant_after_fdr": false
+    },
+    {
+      "comparison_type": "two_group",
+      "metric": "revenue",
+      "groups": [
+        "0",
+        "1"
+      ],
+      "sample_sizes": {
+        "0": 153,
+        "1": 22
+      },
+      "group_means": {
+        "0": 235.26601307,
+        "1": 204.23136364
+      },
+      "group_medians": {
+        "0": 224.6,
+        "1": 212.965
+      },
+      "assumptions": {
+        "normality_group1": {
+          "test": "shapiro_wilk",
+          "n": 153,
+          "statistic": 0.28161767,
+          "p_value": 0.0,
+          "normal_assumed": false
+        },
+        "normality_group2": {
+          "test": "shapiro_wilk",
+          "n": 22,
+          "statistic": 0.96679118,
+          "p_value": 0.63698254,
+          "normal_assumed": true
+        },
+        "levene_p": 0.99348934,
+        "equal_variance_assumed": true
+      },
+      "test_selected": "Mann-Whitney U test (non-parametric)",
+      "selection_rationale": "Normality assumption violated in at least one group (or small sample); selected non-parametric Mann-Whitney U test.",
+      "statistic": 2033.0,
+      "p_value": 0.11572223,
+      "significant_at_alpha": false,
+      "effect_size_name": "rank_biserial_r",
+      "effect_size": -0.20796197,
+      "mean_diff_95ci": [
+        -2.5584,
+        64.6277
+      ],
+      "p_value_note": "p-value is the probability of observing a statistic at least this extreme assuming the null hypothesis of no group difference is true (NOT the probability the null is true).",
+      "p_value_fdr_bh": 0.433958,
+      "significant_after_fdr": false
+    },
+    {
+      "comparison_type": "two_group",
+      "metric": "cost",
+      "groups": [
+        "0",
+        "1"
+      ],
+      "sample_sizes": {
+        "0": 157,
+        "1": 21
+      },
+      "group_means": {
+        "0": 132.09949045,
+        "1": 120.82714286
+      },
+      "group_medians": {
+        "0": 132.25,
+        "1": 113.0
+      },
+      "assumptions": {
+        "normality_group1": {
+          "test": "shapiro_wilk",
+          "n": 157,
+          "statistic": 0.98924684,
+          "p_value": 0.27485736,
+          "normal_assumed": true
+        },
+        "normality_group2": {
+          "test": "shapiro_wilk",
+          "n": 21,
+          "statistic": 0.93601774,
+          "p_value": 0.1816221,
+          "normal_assumed": true
+        },
+        "levene_p": 0.29358329,
+        "equal_variance_assumed": true
+      },
+      "test_selected": "Student's independent t-test",
+      "selection_rationale": "Both groups pass normality checks and Levene's test indicates equal variances.",
+      "statistic": 1.59730358,
+      "p_value": 0.11199192,
+      "significant_at_alpha": false,
+      "effect_size_name": "cohens_d",
+      "effect_size": 0.3711402,
+      "mean_diff_95ci": [
+        -5.4464,
+        27.991
+      ],
+      "p_value_note": "p-value is the probability of observing a statistic at least this extreme assuming the null hypothesis of no group difference is true (NOT the probability the null is true).",
+      "p_value_fdr_bh": 0.433958,
+      "significant_after_fdr": false
+    },
+    {
+      "comparison_type": "two_group",
+      "metric": "order_date__month",
+      "groups": [
+        "0",
+        "1"
+      ],
+      "sample_sizes": {
+        "0": 158,
+        "1": 22
+      },
+      "group_means": {
+        "0": 6.42405063,
+        "1": 6.5
+      },
+      "group_medians": {
+        "0": 6.5,
+        "1": 6.0
+      },
+      "assumptions": {
+        "normality_group1": {
+          "test": "shapiro_wilk",
+          "n": 158,
+          "statistic": 0.94071944,
+          "p_value": 3.54e-06,
+          "normal_assumed": false
+        },
+        "normality_group2": {
+          "test": "shapiro_wilk",
+          "n": 22,
+          "statistic": 0.93148929,
+          "p_value": 0.13178249,
+          "normal_assumed": true
+        },
+        "levene_p": 0.42825736,
+        "equal_variance_assumed": true
+      },
+      "test_selected": "Mann-Whitney U test (non-parametric)",
+      "selection_rationale": "Normality assumption violated in at least one group (or small sample); selected non-parametric Mann-Whitney U test.",
+      "statistic": 1718.5,
+      "p_value": 0.93363742,
+      "significant_at_alpha": false,
+      "effect_size_name": "rank_biserial_r",
+      "effect_size": 0.01121979,
+      "mean_diff_95ci": [
+        -1.608,
+        1.4561
+      ],
+      "p_value_note": "p-value is the probability of observing a statistic at least this extreme assuming the null hypothesis of no group difference is true (NOT the probability the null is true).",
+      "p_value_fdr_bh": 0.966281,
+      "significant_after_fdr": false
+    },
+    {
+      "comparison_type": "categorical_association",
+      "columns": [
+        "region",
+        "channel"
+      ],
+      "n": 180,
+      "test_selected": "Chi-square test of independence",
+      "selection_rationale": "100% of expected cells >= 5 (threshold 80%).",
+      "assumptions_met": true,
+      "statistic": 5.69848431,
+      "dof": 6,
+      "p_value": 0.45779894,
+      "significant_at_alpha": false,
+      "effect_size_name": "cramers_v",
+      "effect_size": 0.12581384,
+      "p_value_fdr_bh": 0.762998,
+      "significant_after_fdr": false
+    },
+    {
+      "comparison_type": "categorical_association",
+      "columns": [
+        "region",
+        "is_returned"
+      ],
+      "n": 180,
+      "test_selected": "Chi-square test of independence",
+      "selection_rationale": "88% of expected cells >= 5 (threshold 80%).",
+      "assumptions_met": true,
+      "statistic": 4.40773188,
+      "dof": 3,
+      "p_value": 0.22066953,
+      "significant_at_alpha": false,
+      "effect_size_name": "cramers_v",
+      "effect_size": 0.1564845,
+      "p_value_fdr_bh": 0.551674,
+      "significant_after_fdr": false
+    },
+    {
+      "comparison_type": "categorical_association",
+      "columns": [
+        "channel",
+        "is_returned"
+      ],
+      "n": 180,
+      "test_selected": "Chi-square test of independence",
+      "selection_rationale": "83% of expected cells >= 5 (threshold 80%).",
+      "assumptions_met": true,
+      "statistic": 0.06860193,
+      "dof": 2,
+      "p_value": 0.96628064,
+      "significant_at_alpha": false,
+      "effect_size_name": "cramers_v",
+      "effect_size": 0.01952234,
+      "p_value_fdr_bh": 0.966281,
+      "significant_after_fdr": false
+    }
+  ],
+  "correlation_tests": [
+    {
+      "variables": [
+        "units",
+        "revenue"
+      ],
+      "n": 175,
+      "pearson_r": 0.0078,
+      "pearson_p": 0.91861239,
+      "pearson_95ci": [
+        -0.1407,
+        0.1559
+      ],
+      "spearman_rho": 0.0298,
+      "spearman_p": 0.69574802,
+      "causation_note": "Observational correlation does not imply causation."
+    },
+    {
+      "variables": [
+        "units",
+        "cost"
+      ],
+      "n": 178,
+      "pearson_r": 0.0654,
+      "pearson_p": 0.38545314,
+      "pearson_95ci": [
+        -0.0824,
+        0.2105
+      ],
+      "spearman_rho": 0.0596,
+      "spearman_p": 0.42950404,
+      "causation_note": "Observational correlation does not imply causation."
+    },
+    {
+      "variables": [
+        "units",
+        "order_date__month"
+      ],
+      "n": 180,
+      "pearson_r": 0.1175,
+      "pearson_p": 0.11606451,
+      "pearson_95ci": [
+        -0.0292,
+        0.2594
+      ],
+      "spearman_rho": 0.1181,
+      "spearman_p": 0.11444275,
+      "causation_note": "Observational correlation does not imply causation."
+    },
+    {
+      "variables": [
+        "revenue",
+        "cost"
+      ],
+      "n": 173,
+      "pearson_r": 0.3298,
+      "pearson_p": 9.4e-06,
+      "pearson_95ci": [
+        0.1899,
+        0.4565
+      ],
+      "spearman_rho": 0.9061,
+      "spearman_p": 0.0,
+      "causation_note": "Observational correlation does not imply causation."
+    },
+    {
+      "variables": [
+        "revenue",
+        "order_date__month"
+      ],
+      "n": 175,
+      "pearson_r": 0.1315,
+      "pearson_p": 0.08283593,
+      "pearson_95ci": [
+        -0.0172,
+        0.2745
+      ],
+      "spearman_rho": 0.3239,
+      "spearman_p": 1.232e-05,
+      "causation_note": "Observational correlation does not imply causation."
+    },
+    {
+      "variables": [
+        "cost",
+        "order_date__month"
+      ],
+      "n": 178,
+      "pearson_r": 0.3307,
+      "pearson_p": 6.54e-06,
+      "pearson_95ci": [
+        0.193,
+        0.4556
+      ],
+      "spearman_rho": 0.317,
+      "spearman_p": 1.628e-05,
+      "causation_note": "Observational correlation does not imply causation."
+    }
+  ]
+}

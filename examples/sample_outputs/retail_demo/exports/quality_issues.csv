@@ -1,0 +1,8 @@
+issue_id,dimension,severity,column,affected_count,affected_pct,evidence,recommended_action
+DQ-001,completeness,low,revenue,5,2.73,5 missing values (2.73%),Investigate missingness mechanism; apply column-specific rule or preserve missing flag.
+DQ-002,completeness,low,cost,2,1.09,2 missing values (1.09%),Investigate missingness mechanism; apply column-specific rule or preserve missing flag.
+DQ-003,uniqueness,medium,__row__,3,1.64,3 exact duplicate rows (1.64%),Verify whether duplicates represent true repeated events or ingestion/logging duplication.
+DQ-004,consistency,medium,order_date,2,1.09,"Mixed date delimiters ('/' in 2, '-' in 181 rows).",Standardize all timestamps to ISO-8601 format.
+DQ-005,consistency,low,region,3,1.64,3 values with leading/trailing whitespace.,Trim leading/trailing whitespace safely.
+DQ-006,consistency,medium,region,1,0.55,"1 categorical casing variant collisions (e.g., 'Sales' vs 'sales').",Normalize categorical casing after verifying variants represent identical labels.
+DQ-007,validity_and_types,medium,revenue,178,97.27,Stored as string/object despite 100.0% numeric-like values (0 unparseable).,Coerce cleanly parseable currency/numeric strings to numeric type; audit unparseable tokens.

@@ -1,0 +1,17 @@
+{
+  "validation_passed": true,
+  "checks": [
+    {
+      "check": "executive_has_row_count",
+      "passed": true
+    },
+    {
+      "check": "technical_has_row_count",
+      "passed": true
+    },
+    {
+      "check": "dq_report_has_score",
+      "passed": true
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Data Quality Report — retail_orders_demo</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; max-width: 980px; margin: 36px auto; padding: 0 24px; color: #0f172a; line-height: 1.6; }
+  h1, h2, h3 { color: #0f172a; border-bottom: 1px solid #e2e8f0; padding-bottom: 4px; }
+  table { border-collapse: collapse; width: 100%; margin: 16px 0; font-size: 13px; }
+  th, td { border: 1px solid #cbd5e1; padding: 8px 10px; text-align: left; }
+  th { background: #f1f5f9; }
+  blockquote { border-left: 4px solid #2563eb; margin: 12px 0; padding: 8px 16px; background: #eff6ff; color: #1e3a8a; }
+  code { background: #f1f5f9; padding: 2px 5px; border-radius: 4px; font-size: 90%; }
+</style>
+</head>
+<body><h1>Data Quality Report: retail_orders_demo</h1>
+<blockquote>
+<p><strong>Run ID:</strong> <code>uda-1670b122e9</code> | <strong>Generated:</strong> <code>2026-12-11T06:15:13.447242+00:00</code>
+<strong>Diagnostic Score:</strong> 99.48/100 (excellent) <em>(Project-specific diagnostic metric; not a universal standard)</em></p>
+</blockquote>
+<h2>1. Original Dataset Condition &amp; Ingestion Findings</h2>
+<p>Files ingested: 1. Diagnostic rows: 183.</p>
+<h2>2. Diagnostic Quality Score Methodology &amp; Breakdown</h2>
+<p>Weights: <code>{&quot;completeness&quot;: 0.3, &quot;uniqueness&quot;: 0.2, &quot;validity_and_types&quot;: 0.25, &quot;consistency&quot;: 0.15, &quot;timeliness_or_temporal_integrity&quot;: 0.1}</code></p>
+<p>Dimension Scores: <code>{&quot;completeness&quot;: 99.62, &quot;uniqueness&quot;: 98.36, &quot;validity_and_types&quot;: 100.0, &quot;consistency&quot;: 99.45, &quot;timeliness_or_temporal_integrity&quot;: 100.0}</code></p>
+<p><em>Evaluated against detected date/time columns.</em></p>
+<h2>3. Missing-Value Analysis</h2>
+<p>Original missing cells: 7 (0.38%).</p>
+<h2>4. Duplicate Record Analysis</h2>
+<p>Original exact duplicate rows: 3 (1.64%).</p>
+<h2>5. Outlier &amp; Implausible Value Analysis</h2>
+<p>No numeric IQR outliers flagged.</p>
+<h2>6. Schema, Data Type &amp; Format Consistency Issues</h2>
+<table>
+<thead>
+<tr>
+<th style="text-align:left">ID</th>
+<th style="text-align:left">Severity</th>
+<th style="text-align:left">Dimension</th>
+<th style="text-align:left">Column</th>
+<th style="text-align:right">Affected</th>
+<th style="text-align:left">Evidence</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:left">DQ-001</td>
+<td style="text-align:left"><strong>low</strong></td>
+<td style="text-align:left">completeness</td>
+<td style="text-align:left"><code>revenue</code></td>
+<td style="text-align:right">5 (2.73%)</td>
+<td style="text-align:left">5 missing values (2.73%)</td>
+</tr>
+<tr>
+<td style="text-align:left">DQ-002</td>
+<td style="text-align:left"><strong>low</strong></td>
+<td style="text-align:left">completeness</td>
+<td style="text-align:left"><code>cost</code></td>
+<td style="text-align:right">2 (1.09%)</td>
+<td style="text-align:left">2 missing values (1.09%)</td>
+</tr>
+<tr>
+<td style="text-align:left">DQ-003</td>
+<td style="text-align:left"><strong>medium</strong></td>
+<td style="text-align:left">uniqueness</td>
+<td style="text-align:left"><code>__row__</code></td>
+<td style="text-align:right">3 (1.64%)</td>
+<td style="text-align:left">3 exact duplicate rows (1.64%)</td>
+</tr>
+<tr>
+<td style="text-align:left">DQ-004</td>
+<td style="text-align:left"><strong>medium</strong></td>
+<td style="text-align:left">consistency</td>
+<td style="text-align:left"><code>order_date</code></td>
+<td style="text-align:right">2 (1.09%)</td>
+<td style="text-align:left">Mixed date delimiters ('/' in 2, '-' in 181 rows).</td>
+</tr>
+<tr>
+<td style="text-align:left">DQ-005</td>
+<td style="text-align:left"><strong>low</strong></td>
+<td style="text-align:left">consistency</td>
+<td style="text-align:left"><code>region</code></td>
+<td style="text-align:right">3 (1.64%)</td>
+<td style="text-align:left">3 values with leading/trailing whitespace.</td>
+</tr>
+<tr>
+<td style="text-align:left">DQ-006</td>
+<td style="text-align:left"><strong>medium</strong></td>
+<td style="text-align:left">consistency</td>
+<td style="text-align:left"><code>region</code></td>
+<td style="text-align:right">1 (0.55%)</td>
+<td style="text-align:left">1 categorical casing variant collisions (e.g., 'Sales' vs 'sales').</td>
+</tr>
+<tr>
+<td style="text-align:left">DQ-007</td>
+<td style="text-align:left"><strong>medium</strong></td>
+<td style="text-align:left">validity_and_types</td>
+<td style="text-align:left"><code>revenue</code></td>
+<td style="text-align:right">178 (97.27%)</td>
+<td style="text-align:left">Stored as string/object despite 100.0% numeric-like values (0 unparseable).</td>
+</tr>
+</tbody>
+</table>
+<h2>7. Cleaning Operations &amp; Before/After Comparison</h2>
+<p>Before/After: <code>{&quot;rows_before&quot;: 183, &quot;rows_after&quot;: 180, &quot;rows_removed&quot;: 3, &quot;columns_before&quot;: 10, &quot;columns_after&quot;: 13, &quot;indicator_columns_added&quot;: 3, &quot;missing_cells_original_cols_before&quot;: 7, &quot;missing_cells_original_cols_after&quot;: 7, &quot;duplicate_rows_before&quot;: 3, &quot;duplicate_rows_after&quot;: 0}</code></p>
+<ul>
+<li><strong>Step 1</strong> (<code>region</code> — <code>text_whitespace_normalization</code>): Trimmed and normalized whitespace. (rows: 183 -&gt; 183, cells: 3)</li>
+<li><strong>Step 2</strong> (<code>order_date</code> — <code>standardize_datetime</code>): Parsed mixed date/time strings to datetime64 (success rate 100.0%). (rows: 183 -&gt; 183, cells: 183)</li>
+<li><strong>Step 3</strong> (<code>region</code> — <code>categorical_case_standardization</code>): Merged case-only variants to most frequent canonical label. (rows: 183 -&gt; 183, cells: 3)</li>
+<li><strong>Step 4</strong> (<code>revenue</code> — <code>coerce_numeric_string</code>): Parsed numeric/currency strings (success rate 100.0%). (rows: 183 -&gt; 183, cells: 178)</li>
+<li><strong>Step 5</strong> (<code>__row__</code> — <code>remove_exact_duplicates</code>): Removed exact full-row duplicates (first occurrence kept). (rows: 183 -&gt; 180, cells: 3)</li>
+<li><strong>Step 6</strong> (<code>revenue</code> — <code>add_missing_indicator</code>): Recorded missingness indicator for 5 missing values (2.78%). (rows: 180 -&gt; 180, cells: 5)</li>
+<li><strong>Step 7</strong> (<code>cost</code> — <code>add_missing_indicator</code>): Recorded missingness indicator for 2 missing values (1.11%). (rows: 180 -&gt; 180, cells: 2)</li>
+<li><strong>Step 8</strong> (<code>revenue</code> — <code>flag_iqr_outliers</code>): Flagged 3 IQR outliers outside [99.245, 345.285] without removing rows. (rows: 180 -&gt; 180, cells: 3)</li>
+</ul>
+<h2>8. Unresolved Issues &amp; Recommended Stewardship Actions</h2>
+<ul>
+<li><code>revenue</code>: 5 missing values (2.78%) preserved with 'revenue__was_missing' flag (conservative default).</li>
+<li><code>cost</code>: 2 missing values (1.11%) preserved with 'cost__was_missing' flag (conservative default).</li>
+</ul>
+</body>
+</html>

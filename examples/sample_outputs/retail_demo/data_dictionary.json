@@ -1,0 +1,225 @@
+[
+  {
+    "column_name": "order_id",
+    "observed_dtype": "str",
+    "semantic_type": "text",
+    "inferred_meaning_provisional": "Provisional unstructured text field (order id)",
+    "confidence_in_inference": "low",
+    "example_values_safe": [
+      "ORD-1000",
+      "ORD-1001",
+      "ORD-1002",
+      "ORD-1003",
+      "ORD-1004"
+    ],
+    "unique_count": 180,
+    "missing_pct": 0.0,
+    "potential_unit": null,
+    "identifier_classification": "non_identifier",
+    "analytical_relevance": "free_text",
+    "is_sensitive": false,
+    "suggested_validation_rules": [
+      "non_null_observed (check NOT NULL invariant)"
+    ]
+  },
+  {
+    "column_name": "customer_id",
+    "observed_dtype": "str",
+    "semantic_type": "categorical",
+    "inferred_meaning_provisional": "Provisional categorical/grouping dimension (customer id)",
+    "confidence_in_inference": "medium",
+    "example_values_safe": [
+      "CUST-001",
+      "CUST-002",
+      "CUST-003",
+      "CUST-004",
+      "CUST-005"
+    ],
+    "unique_count": 60,
+    "missing_pct": 0.0,
+    "potential_unit": null,
+    "identifier_classification": "non_identifier",
+    "analytical_relevance": "dimension",
+    "is_sensitive": false,
+    "suggested_validation_rules": [
+      "non_null_observed (check NOT NULL invariant)"
+    ]
+  },
+  {
+    "column_name": "customer_email",
+    "observed_dtype": "str",
+    "semantic_type": "categorical",
+    "inferred_meaning_provisional": "Provisional categorical/grouping dimension (customer email)",
+    "confidence_in_inference": "medium",
+    "example_values_safe": [
+      "[REDACTED - SENSITIVE]"
+    ],
+    "unique_count": 60,
+    "missing_pct": 0.0,
+    "potential_unit": null,
+    "identifier_classification": "non_identifier",
+    "analytical_relevance": "dimension",
+    "is_sensitive": true,
+    "suggested_validation_rules": [
+      "non_null_observed (check NOT NULL invariant)"
+    ]
+  },
+  {
+    "column_name": "order_date",
+    "observed_dtype": "str",
+    "semantic_type": "datetime_string",
+    "inferred_meaning_provisional": "Provisional timestamp/date attribute (order date)",
+    "confidence_in_inference": "medium",
+    "example_values_safe": [
+      "2025-01-01",
+      "2025-01-03",
+      "2025-01-05",
+      "2025-01-07",
+      "2025-01-09"
+    ],
+    "unique_count": 180,
+    "missing_pct": 0.0,
+    "potential_unit": null,
+    "identifier_classification": "non_identifier",
+    "analytical_relevance": "time_index",
+    "is_sensitive": false,
+    "suggested_validation_rules": [
+      "non_null_observed (check NOT NULL invariant)",
+      "valid_iso_datetime_parse"
+    ]
+  },
+  {
+    "column_name": "region",
+    "observed_dtype": "str",
+    "semantic_type": "categorical",
+    "inferred_meaning_provisional": "Provisional categorical/grouping dimension (region)",
+    "confidence_in_inference": "medium",
+    "example_values_safe": [
+      "North",
+      "East",
+      "South",
+      "South",
+      "South"
+    ],
+    "unique_count": 5,
+    "missing_pct": 0.0,
+    "potential_unit": null,
+    "identifier_classification": "non_identifier",
+    "analytical_relevance": "dimension",
+    "is_sensitive": false,
+    "suggested_validation_rules": [
+      "non_null_observed (check NOT NULL invariant)"
+    ]
+  },
+  {
+    "column_name": "channel",
+    "observed_dtype": "str",
+    "semantic_type": "categorical",
+    "inferred_meaning_provisional": "Provisional categorical/grouping dimension (channel)",
+    "confidence_in_inference": "medium",
+    "example_values_safe": [
+      "MobileApp",
+      "MobileApp",
+      "RetailStore",
+      "RetailStore",
+      "Web"
+    ],
+    "unique_count": 3,
+    "missing_pct": 0.0,
+    "potential_unit": null,
+    "identifier_classification": "non_identifier",
+    "analytical_relevance": "dimension",
+    "is_sensitive": false,
+    "suggested_validation_rules": [
+      "non_null_observed (check NOT NULL invariant)"
+    ]
+  },
+  {
+    "column_name": "units",
+    "observed_dtype": "int64",
+    "semantic_type": "numeric",
+    "inferred_meaning_provisional": "Provisional numeric measure representing units",
+    "confidence_in_inference": "low",
+    "example_values_safe": [
+      "3",
+      "7",
+      "2",
+      "6",
+      "6"
+    ],
+    "unique_count": 7,
+    "missing_pct": 0.0,
+    "potential_unit": null,
+    "identifier_classification": "non_identifier",
+    "analytical_relevance": "measure",
+    "is_sensitive": false,
+    "suggested_validation_rules": [
+      "non_null_observed (check NOT NULL invariant)"
+    ]
+  },
+  {
+    "column_name": "revenue",
+    "observed_dtype": "str",
+    "semantic_type": "numeric_string",
+    "inferred_meaning_provisional": "Provisional numeric measure representing revenue (probable unit: currency)",
+    "confidence_in_inference": "medium",
+    "example_values_safe": [
+      "$254.23",
+      "$208.99",
+      "$155.01",
+      "$158.49",
+      "$191.91"
+    ],
+    "unique_count": 174,
+    "missing_pct": 2.73,
+    "potential_unit": "currency",
+    "identifier_classification": "non_identifier",
+    "analytical_relevance": "measure",
+    "is_sensitive": false,
+    "suggested_validation_rules": []
+  },
+  {
+    "column_name": "cost",
+    "observed_dtype": "float64",
+    "semantic_type": "numeric",
+    "inferred_meaning_provisional": "Provisional numeric measure representing cost (probable unit: currency)",
+    "confidence_in_inference": "medium",
+    "example_values_safe": [
+      "126.69",
+      "132.17",
+      "91.19",
+      "82.06",
+      "105.84"
+    ],
+    "unique_count": 177,
+    "missing_pct": 1.09,
+    "potential_unit": "currency",
+    "identifier_classification": "non_identifier",
+    "analytical_relevance": "measure",
+    "is_sensitive": false,
+    "suggested_validation_rules": []
+  },
+  {
+    "column_name": "is_returned",
+    "observed_dtype": "int64",
+    "semantic_type": "boolean_numeric",
+    "inferred_meaning_provisional": "Provisional categorical/grouping dimension (is returned)",
+    "confidence_in_inference": "medium",
+    "example_values_safe": [
+      "0",
+      "0",
+      "0",
+      "0",
+      "0"
+    ],
+    "unique_count": 2,
+    "missing_pct": 0.0,
+    "potential_unit": null,
+    "identifier_classification": "non_identifier",
+    "analytical_relevance": "dimension",
+    "is_sensitive": false,
+    "suggested_validation_rules": [
+      "non_null_observed (check NOT NULL invariant)"
+    ]
+  }
+]

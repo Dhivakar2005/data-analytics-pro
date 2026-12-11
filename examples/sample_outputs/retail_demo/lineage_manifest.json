@@ -1,0 +1,291 @@
+{
+  "run_id": "uda-1670b122e9",
+  "started_at_utc": "2026-12-11T06:15:10.064914+00:00",
+  "completed_at_utc": "2026-12-11T06:15:13.976411+00:00",
+  "timezone": "UTC",
+  "mode": "complete",
+  "random_seed": 42,
+  "input_files": [
+    {
+      "file_name": "retail_orders_demo.csv",
+      "exists": true,
+      "size_bytes": 15749,
+      "sha256": "a7dd8c020266ae6fa9f6e85c0e5218bcc13bc60306fdea7eedadeaaa8dff3f9f"
+    }
+  ],
+  "runtime": {
+    "python_version": "3.12.10",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "ram_gb": 15.69,
+    "disk_free_gb": 89.66,
+    "packages": {
+      "pandas": "3.0.6",
+      "numpy": "2.5.4",
+      "pyarrow": "26.0.0",
+      "scipy": "1.18.1",
+      "sklearn": "1.9.1",
+      "duckdb": null,
+      "polars": null,
+      "openpyxl": null,
+      "xlrd": null,
+      "statsmodels": null,
+      "matplotlib": null,
+      "seaborn": null,
+      "plotly": "7.1.0",
+      "reportlab": null,
+      "jinja2": "3.1.6",
+      "pypdf": "6.21.4",
+      "docx": null,
+      "lxml": null,
+      "bs4": null,
+      "pandera": null,
+      "pytest": null,
+      "PIL": "12.3.0",
+      "charset_normalizer": "3.5.2",
+      "yaml": "6.0.3",
+      "orjson": "3.13.0"
+    },
+    "fallbacks_active": {
+      "excel_xlsx": "stdlib_ooxml_fallback",
+      "large_data": "pandas_chunked",
+      "static_charts": "pillow_raster_fallback",
+      "statistics_advanced": "scipy_numpy_fallback",
+      "pdf_export": "unavailable"
+    }
+  },
+  "reproduce_command": "python scripts/run_analysis.py --input examples/sample_data/retail_orders_demo.csv --output-dir examples/sample_outputs/retail_demo --mode complete",
+  "validation_summary": {
+    "cleaning_reconciliation_passed": true,
+    "charts_validation_passed": true,
+    "transformation_validation_passed": true
+  },
+  "artifact_integrity": {
+    "validation_passed": true,
+    "total_checked": 17,
+    "checks": [
+      {
+        "file": "examples\\sample_outputs\\retail_demo\\exports\\analysis_workbook.xlsx",
+        "exists": true,
+        "size_bytes": 13816,
+        "passed": true,
+        "error": null
+      },
+      {
+        "file": "examples\\sample_outputs\\retail_demo\\reports\\dashboard.html",
+        "exists": true,
+        "size_bytes": 141283,
+        "passed": true,
+        "error": null
+      },
+      {
+        "file": "examples\\sample_outputs\\retail_demo\\reports\\executive_report.md",
+        "exists": true,
+        "size_bytes": 11678,
+        "passed": true,
+        "error": null
+      },
+      {
+        "file": "examples\\sample_outputs\\retail_demo\\reports\\executive_report.html",
+        "exists": true,
+        "size_bytes": 17024,
+        "passed": true,
+        "error": null
+      },
+      {
+        "file": "examples\\sample_outputs\\retail_demo\\reports\\technical_report.md",
+        "exists": true,
+        "size_bytes": 9031,
+        "passed": true,
+        "error": null
+      },
+      {
+        "file": "examples\\sample_outputs\\retail_demo\\reports\\data_quality_report.md",
+        "exists": true,
+        "size_bytes": 3684,
+        "passed": true,
+        "error": null
+      },
+      {
+        "file": "examples\\sample_outputs\\retail_demo\\exports\\kpi_summary.csv",
+        "exists": true,
+        "size_bytes": 306,
+        "passed": true,
+        "error": null
+      },
+      {
+        "file": "examples\\sample_outputs\\retail_demo\\exports\\data_dictionary.csv",
+        "exists": true,
+        "size_bytes": 2477,
+        "passed": true,
+        "error": null
+      },
+      {
+        "file": "examples\\sample_outputs\\retail_demo\\exports\\quality_issues.csv",
+        "exists": true,
+        "size_bytes": 1239,
+        "passed": true,
+        "error": null
+      },
+      {
+        "file": "examples\\sample_outputs\\retail_demo\\exports\\insights_register.csv",
+        "exists": true,
+        "size_bytes": 5625,
+        "passed": true,
+        "error": null
+      },
+      {
+        "file": "examples\\sample_outputs\\retail_demo\\exports\\coverage_checklist.csv",
+        "exists": true,
+        "size_bytes": 1572,
+        "passed": true,
+        "error": null
+      },
+      {
+        "file": "examples\\sample_outputs\\retail_demo\\charts\\chart_retail_orders_demo_dist_units.png",
+        "exists": true,
+        "size_bytes": 7736,
+        "passed": true,
+        "error": null
+      },
+      {
+        "file": "examples\\sample_outputs\\retail_demo\\charts\\chart_retail_orders_demo_cat_region.png",
+        "exists": true,
+        "size_bytes": 14823,
+        "passed": true,
+        "error": null
+      },
+      {
+        "file": "examples\\sample_outputs\\retail_demo\\charts\\chart_retail_orders_demo_grp_region_units.png",
+        "exists": true,
+        "size_bytes": 16811,
+        "passed": true,
+        "error": null
+      },
+      {
+        "file": "examples\\sample_outputs\\retail_demo\\charts\\chart_retail_orders_demo_ts_units.png",
+        "exists": true,
+        "size_bytes": 14774,
+        "passed": true,
+        "error": null
+      },
+      {
+        "file": "examples\\sample_outputs\\retail_demo\\charts\\chart_retail_orders_demo_scatter_units_revenue.png",
+        "exists": true,
+        "size_bytes": 8305,
+        "passed": true,
+        "error": null
+      },
+      {
+        "file": "examples\\sample_outputs\\retail_demo\\charts\\chart_retail_orders_demo_corr_heatmap.png",
+        "exists": true,
+        "size_bytes": 35350,
+        "passed": true,
+        "error": null
+      }
+    ]
+  },
+  "output_files": [
+    {
+      "file_name": "analysis_workbook.xlsx",
+      "path": "examples\\sample_outputs\\retail_demo\\exports\\analysis_workbook.xlsx",
+      "size_bytes": 13816,
+      "sha256": "64ab122b93f0c31a4394e0e493b3bd99302f791c94ea4950f298ff39f8312c9e"
+    },
+    {
+      "file_name": "dashboard.html",
+      "path": "examples\\sample_outputs\\retail_demo\\reports\\dashboard.html",
+      "size_bytes": 141283,
+      "sha256": "01c88e5633534b9e6da2711f889bb81870a34688ff2a5e48e0a10cbaafe413e7"
+    },
+    {
+      "file_name": "executive_report.md",
+      "path": "examples\\sample_outputs\\retail_demo\\reports\\executive_report.md",
+      "size_bytes": 11678,
+      "sha256": "6d44033110eca5f95170ac816dd8a4ee029a01c5ceb32b492f387fa15d74bdfd"
+    },
+    {
+      "file_name": "executive_report.html",
+      "path": "examples\\sample_outputs\\retail_demo\\reports\\executive_report.html",
+      "size_bytes": 17024,
+      "sha256": "84f320bc802fdecc9f7a348093fabf49bcfdfba1b8280661e2771d7dbed0ae2a"
+    },
+    {
+      "file_name": "technical_report.md",
+      "path": "examples\\sample_outputs\\retail_demo\\reports\\technical_report.md",
+      "size_bytes": 9031,
+      "sha256": "3334a49bbe159bdd1c0de15edfb34f40d91eab28ab470cf95171bce6080b8efd"
+    },
+    {
+      "file_name": "data_quality_report.md",
+      "path": "examples\\sample_outputs\\retail_demo\\reports\\data_quality_report.md",
+      "size_bytes": 3684,
+      "sha256": "a43678826677493aeecc62bfb16f7da580b9bd3c7acab157316eec33c40c3163"
+    },
+    {
+      "file_name": "kpi_summary.csv",
+      "path": "examples\\sample_outputs\\retail_demo\\exports\\kpi_summary.csv",
+      "size_bytes": 306,
+      "sha256": "e9a659dfc4b50122ac7896a955338831434d8a506074de5a312fe5d8a82dd432"
+    },
+    {
+      "file_name": "data_dictionary.csv",
+      "path": "examples\\sample_outputs\\retail_demo\\exports\\data_dictionary.csv",
+      "size_bytes": 2477,
+      "sha256": "ca2c8f20b8c60b3f25a0b7739636d25005aed0ae0a4a2ca20c6c817331584b2d"
+    },
+    {
+      "file_name": "quality_issues.csv",
+      "path": "examples\\sample_outputs\\retail_demo\\exports\\quality_issues.csv",
+      "size_bytes": 1239,
+      "sha256": "2a0303d369153ba99e8c33048382ccb48f9d39cdcfd9e082b705a385b752d921"
+    },
+    {
+      "file_name": "insights_register.csv",
+      "path": "examples\\sample_outputs\\retail_demo\\exports\\insights_register.csv",
+      "size_bytes": 5625,
+      "sha256": "fba5f6fc171e581d2c90a5486b45e4f0f6c10e5604e0ad1fa574c9b6c351970c"
+    },
+    {
+      "file_name": "coverage_checklist.csv",
+      "path": "examples\\sample_outputs\\retail_demo\\exports\\coverage_checklist.csv",
+      "size_bytes": 1572,
+      "sha256": "1ec9d8f306e2b4c3744186b1bb9352b0c42d379082a8dacc32ba248117e00ed7"
+    },
+    {
+      "file_name": "chart_retail_orders_demo_dist_units.png",
+      "path": "examples\\sample_outputs\\retail_demo\\charts\\chart_retail_orders_demo_dist_units.png",
+      "size_bytes": 7736,
+      "sha256": "3fe3cef0eb6a6e6a98230f41093cf31a6ad751b74d229f3f7470fc69a394bfbc"
+    },
+    {
+      "file_name": "chart_retail_orders_demo_cat_region.png",
+      "path": "examples\\sample_outputs\\retail_demo\\charts\\chart_retail_orders_demo_cat_region.png",
+      "size_bytes": 14823,
+      "sha256": "bb94af89e66b4f947df4c55170b5e2fb1a182b11754bf6ba4be4116e22c09fc3"
+    },
+    {
+      "file_name": "chart_retail_orders_demo_grp_region_units.png",
+      "path": "examples\\sample_outputs\\retail_demo\\charts\\chart_retail_orders_demo_grp_region_units.png",
+      "size_bytes": 16811,
+      "sha256": "73d0bbd6b4d79d82d3e64e186908cd1acb90e458c1d2c51136de8db2f6733502"
+    },
+    {
+      "file_name": "chart_retail_orders_demo_ts_units.png",
+      "path": "examples\\sample_outputs\\retail_demo\\charts\\chart_retail_orders_demo_ts_units.png",
+      "size_bytes": 14774,
+      "sha256": "a53258f0da56a25b8b9e9332e44d1f39caece5ad34ba2a1e14efbbb04e613916"
+    },
+    {
+      "file_name": "chart_retail_orders_demo_scatter_units_revenue.png",
+      "path": "examples\\sample_outputs\\retail_demo\\charts\\chart_retail_orders_demo_scatter_units_revenue.png",
+      "size_bytes": 8305,
+      "sha256": "fdc530e97a4d6c8919e498c5989e08746095beab2f13f4e3fa21aac08f9e1a5d"
+    },
+    {
+      "file_name": "chart_retail_orders_demo_corr_heatmap.png",
+      "path": "examples\\sample_outputs\\retail_demo\\charts\\chart_retail_orders_demo_corr_heatmap.png",
+      "size_bytes": 35350,
+      "sha256": "b740a8ef5592b6c424443bfa6f760b526f3fb8d16ea0411af33ca9acbd5ddbff"
+    }
+  ]
+}

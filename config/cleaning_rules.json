@@ -1,0 +1,46 @@
+{
+  "safeguards": {
+    "preserve_originals": true,
+    "auto_drop_outliers": false,
+    "require_approval_for_row_drop_pct_above": 10.0,
+    "require_approval_for_high_missing_col_drop_pct": 80.0,
+    "uniform_imputation_allowed": false
+  },
+  "text_normalization": {
+    "strip_whitespace": true,
+    "collapse_internal_spaces": true,
+    "standardize_null_tokens": ["", "NA", "N/A", "na", "n/a", "NULL", "null", "None", "none", "NaN", "nan", "-", "--", "?"]
+  },
+  "duplicates": {
+    "exact_row_duplicates": "flag_and_deduplicate_if_configured",
+    "default_action": "remove_exact_duplicates",
+    "keep": "first"
+  },
+  "missing_values": {
+    "numeric_low_skew_strategy": "mean_only_when_approved_or_flag",
+    "numeric_default_strategy": "preserve_and_flag",
+    "numeric_safe_impute_threshold_pct": 5.0,
+    "categorical_default_strategy": "preserve_or_label_missing",
+    "categorical_missing_label": "Missing",
+    "datetime_default_strategy": "preserve"
+  },
+  "outliers": {
+    "default_action": "flag_only",
+    "winsorize_requires_explicit_flag": true,
+    "iqr_multiplier": 1.5
+  },
+  "dates": {
+    "parse_mixed_formats": true,
+    "output_iso_format": true,
+    "flag_future_dates_for_historical_domains": true
+  },
+  "type_coercion": {
+    "coerce_numeric_strings": true,
+    "strip_currency_symbols": ["$", "€", "£", "¥", ","],
+    "coerce_boolean_tokens": {
+      "true": ["true", "yes", "y", "1", "t"],
+      "false": ["false", "no", "n", "0", "f"]
+    },
+    "min_parse_success_rate": 0.90
+  }
+}

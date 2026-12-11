@@ -1,0 +1,6 @@
+label,value,subtext
+Rows (Original -> Cleaned),183 -> 180,3 duplicates removed
+Columns (Orig / Added Flags),10 / +3,Memory: 0.026 MB
+Diagnostic Quality Score,99.48/100,Rating: excellent (project-specific)
+Missing Cells (Original),0.38%,7 cells
+units (Mean / Median),4.25 / 4.00,"Range: [1.00, 7.00]"

@@ -1,0 +1,89 @@
+{
+  "mode": "complete",
+  "tables_discovered": [
+    "retail_orders_demo"
+  ],
+  "primary_table": "retail_orders_demo",
+  "inferred_domain_provisional": {
+    "inferred_domain": "e_commerce",
+    "confidence": "low",
+    "matched_signals": [
+      "order_id"
+    ],
+    "provisional": true
+  },
+  "runtime_fallbacks": {
+    "excel_xlsx": "stdlib_ooxml_fallback",
+    "large_data": "pandas_chunked",
+    "static_charts": "pillow_raster_fallback",
+    "statistics_advanced": "scipy_numpy_fallback",
+    "pdf_export": "unavailable"
+  },
+  "planned_operations": [
+    {
+      "stage": "1-2. Ingestion & Understanding",
+      "planned": true,
+      "reason": "Identify format, encoding, schema, keys, and domain."
+    },
+    {
+      "stage": "3 & 15. Profiling & Data Dictionary",
+      "planned": true,
+      "reason": "Compute distributions, missingness, and privacy-safe semantics."
+    },
+    {
+      "stage": "4. Data Quality Assessment",
+      "planned": true,
+      "reason": "Score completeness, uniqueness, validity, consistency, and timeliness."
+    },
+    {
+      "stage": "5. Safe Data Cleaning",
+      "planned": true,
+      "reason": "Standardize types/whitespace/dates and flag issues without mutating originals."
+    },
+    {
+      "stage": "13. Transformation & Feature Engineering",
+      "planned": true,
+      "reason": "Derive date parts and safe domain ratios when applicable."
+    },
+    {
+      "stage": "14 & 19. Multi-Dataset Integration / Drift",
+      "planned": false,
+      "reason": "Evaluate join cardinality, union compatibility, or period drift across tables."
+    },
+    {
+      "stage": "6 & 18. EDA & Insight Discovery",
+      "planned": true,
+      "reason": "Explore univariate/bivariate/multivariate patterns and rank evidence."
+    },
+    {
+      "stage": "7. Statistical Analysis",
+      "planned": true,
+      "reason": "Run assumption-checked hypothesis tests and correlations with FDR adjustment."
+    },
+    {
+      "stage": "8 & 17. Advanced ML & Business Analytics",
+      "planned": true,
+      "reason": "Run clustering/anomaly detection/Pareto/RFM and predictive modeling if justified."
+    },
+    {
+      "stage": "16. Time-Series Analytics",
+      "planned": true,
+      "reason": "Evaluate temporal trend, seasonality, and backtested forecasts if >= 12 periods."
+    },
+    {
+      "stage": "9. Visualization & Dashboard",
+      "planned": true,
+      "reason": "Generate validated PNG charts and interactive HTML dashboard."
+    },
+    {
+      "stage": "10, 11, 12, 20. Reporting, Validation & Lineage",
+      "planned": true,
+      "reason": "Synthesize BI insights, reconcile metrics, export multi-format reports and SHA-256 lineage."
+    }
+  ],
+  "risks_and_limitations": [
+    "Diagnostic quality score is project-specific.",
+    "Observational associations do not establish causality.",
+    "Missing optional libraries fall back to disclosed core/stdlib implementations."
+  ]
+}

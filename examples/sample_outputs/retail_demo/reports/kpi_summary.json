@@ -1,0 +1,27 @@
+[
+  {
+    "label": "Rows (Original -> Cleaned)",
+    "value": "183 -> 180",
+    "subtext": "3 duplicates removed"
+  },
+  {
+    "label": "Columns (Orig / Added Flags)",
+    "value": "10 / +3",
+    "subtext": "Memory: 0.026 MB"
+  },
+  {
+    "label": "Diagnostic Quality Score",
+    "value": "99.48/100",
+    "subtext": "Rating: excellent (project-specific)"
+  },
+  {
+    "label": "Missing Cells (Original)",
+    "value": "0.38%",
+    "subtext": "7 cells"
+  },
+  {
+    "label": "units (Mean / Median)",
+    "value": "4.25 / 4.00",
+    "subtext": "Range: [1.00, 7.00]"
+  }
+]

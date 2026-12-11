@@ -1,0 +1,38 @@
+{
+  "table_name": "retail_orders_demo",
+  "rows": 180,
+  "columns_before": 13,
+  "columns_after": 19,
+  "transformations": [
+    {
+      "source_column": "order_date",
+      "generated_columns": [
+        "order_date__year",
+        "order_date__month",
+        "order_date__quarter",
+        "order_date__dayofweek"
+      ],
+      "operation": "datetime_feature_extraction",
+      "purpose": "Enable temporal trend and seasonality grouping.",
+      "formula_or_params": "year, month, quarter, dayofweek (0=Mon)",
+      "leakage_note": "No target leakage"
+    },
+    {
+      "source_column": "revenue,cost",
+      "generated_columns": [
+        "calc_profit",
+        "calc_margin_pct"
+      ],
+      "operation": "derived_financial_metrics",
+      "purpose": "Measure unit/order profitability.",
+      "formula_or_params": "calc_profit = revenue - cost; calc_margin_pct = calc_profit / revenue * 100",
+      "leakage_note": "No target leakage"
+    }
+  ],
+  "validation": {
+    "row_count_preserved": true,
+    "infinite_value_columns": [],
+    "passed": true
+  },
+  "transformed_file": "examples\\sample_outputs\\retail_demo\\data\\transformed_retail_orders_demo.csv"
+}

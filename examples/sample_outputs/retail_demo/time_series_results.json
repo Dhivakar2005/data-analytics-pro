@@ -1,0 +1,133 @@
+{
+  "table_name": "retail_orders_demo",
+  "status": "completed",
+  "date_column": "order_date",
+  "value_column": "units",
+  "aggregation_used": "sum",
+  "periods_count": 180,
+  "date_range": {
+    "start": "2025-01-01T00:00:00",
+    "end": "2025-12-25T00:00:00"
+  },
+  "chronology_checks": {
+    "input_was_out_of_order": false,
+    "duplicate_timestamps_aggregated": 0,
+    "inferred_frequency": "daily_like",
+    "irregular_gaps_detected": 0
+  },
+  "linear_trend": {
+    "slope_per_period": 0.0043,
+    "r_squared": 0.0129,
+    "p_value": 0.128653
+  },
+  "stationarity": {
+    "method": "split_half_ks_fallback (statsmodels not installed)",
+    "first_half_mean": 4.1222,
+    "second_half_mean": 4.4444,
+    "ks_p_value": 0.7621,
+    "likely_stationary": true
+  },
+  "decomposition": {
+    "status": "completed_fallback",
+    "method": "numpy_moving_average_fallback (statsmodels not installed)",
+    "period": 7,
+    "seasonal_strength_ratio": 0.149
+  },
+  "autocorrelation": [
+    {
+      "lag": 1,
+      "acf": -0.0993
+    },
+    {
+      "lag": 2,
+      "acf": 0.081
+    },
+    {
+      "lag": 3,
+      "acf": -0.0905
+    },
+    {
+      "lag": 4,
+      "acf": 0.1007
+    },
+    {
+      "lag": 5,
+      "acf": -0.0113
+    },
+    {
+      "lag": 6,
+      "acf": 0.0811
+    },
+    {
+      "lag": 7,
+      "acf": 0.0008
+    },
+    {
+      "lag": 8,
+      "acf": 0.0405
+    },
+    {
+      "lag": 9,
+      "acf": 0.0571
+    },
+    {
+      "lag": 10,
+      "acf": -0.0792
+    }
+  ],
+  "backtesting": {
+    "holdout_periods": 6,
+    "naive_baseline_metrics": {
+      "mae": 2.6667,
+      "rmse": 3.2146,
+      "mape_pct": 95.56
+    },
+    "holt_model_name": "Holt Linear Fallback (NumPy; statsmodels not installed)",
+    "holt_model_metrics": {
+      "mae": 3.912,
+      "rmse": 4.236,
+      "mape_pct": 129.29
+    },
+    "model_beats_naive_rmse": false
+  },
+  "forecast_next_periods": [
+    {
+      "step_ahead": 1,
+      "forecast": 4.7525,
+      "lower_95": -3.5501,
+      "upper_95": 13.055
+    },
+    {
+      "step_ahead": 2,
+      "forecast": 4.6898,
+      "lower_95": -7.0518,
+      "upper_95": 16.4313
+    },
+    {
+      "step_ahead": 3,
+      "forecast": 4.627,
+      "lower_95": -9.7534,
+      "upper_95": 19.0075
+    },
+    {
+      "step_ahead": 4,
+      "forecast": 4.5643,
+      "lower_95": -12.0408,
+      "upper_95": 21.1694
+    },
+    {
+      "step_ahead": 5,
+      "forecast": 4.5016,
+      "lower_95": -14.0635,
+      "upper_95": 23.0667
+    },
+    {
+      "step_ahead": 6,
+      "forecast": 4.4389,
+      "lower_95": -15.8981,
+      "upper_95": 24.7759
+    }
+  ],
+  "temporal_anomalies_dates": [],
+  "limitations": "Forecast intervals widen with horizon and assume trend persistence; irregular gaps or short history reduce reliability."
+}

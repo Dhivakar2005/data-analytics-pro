@@ -1,0 +1,136 @@
+{
+  "table_name": "retail_orders_demo",
+  "audit_log": [
+    {
+      "step": 1,
+      "column": "region",
+      "operation": "text_whitespace_normalization",
+      "reason": "Trimmed and normalized whitespace.",
+      "rows_before": 183,
+      "rows_after": 183,
+      "cells_modified": 3,
+      "reversible": true,
+      "details": null
+    },
+    {
+      "step": 2,
+      "column": "order_date",
+      "operation": "standardize_datetime",
+      "reason": "Parsed mixed date/time strings to datetime64 (success rate 100.0%).",
+      "rows_before": 183,
+      "rows_after": 183,
+      "cells_modified": 183,
+      "reversible": true,
+      "details": null
+    },
+    {
+      "step": 3,
+      "column": "region",
+      "operation": "categorical_case_standardization",
+      "reason": "Merged case-only variants to most frequent canonical label.",
+      "rows_before": 183,
+      "rows_after": 183,
+      "cells_modified": 3,
+      "reversible": true,
+      "details": {
+        "canonical_map": {
+          "east": "East",
+          "north": "North",
+          "south": "South",
+          "west": "West"
+        }
+      }
+    },
+    {
+      "step": 4,
+      "column": "revenue",
+      "operation": "coerce_numeric_string",
+      "reason": "Parsed numeric/currency strings (success rate 100.0%).",
+      "rows_before": 183,
+      "rows_after": 183,
+      "cells_modified": 178,
+      "reversible": true,
+      "details": null
+    },
+    {
+      "step": 5,
+      "column": "__row__",
+      "operation": "remove_exact_duplicates",
+      "reason": "Removed exact full-row duplicates (first occurrence kept).",
+      "rows_before": 183,
+      "rows_after": 180,
+      "cells_modified": 3,
+      "reversible": false,
+      "details": null
+    },
+    {
+      "step": 6,
+      "column": "revenue",
+      "operation": "add_missing_indicator",
+      "reason": "Recorded missingness indicator for 5 missing values (2.78%).",
+      "rows_before": 180,
+      "rows_after": 180,
+      "cells_modified": 5,
+      "reversible": true,
+      "details": null
+    },
+    {
+      "step": 7,
+      "column": "cost",
+      "operation": "add_missing_indicator",
+      "reason": "Recorded missingness indicator for 2 missing values (1.11%).",
+      "rows_before": 180,
+      "rows_after": 180,
+      "cells_modified": 2,
+      "reversible": true,
+      "details": null
+    },
+    {
+      "step": 8,
+      "column": "revenue",
+      "operation": "flag_iqr_outliers",
+      "reason": "Flagged 3 IQR outliers outside [99.245, 345.285] without removing rows.",
+      "rows_before": 180,
+      "rows_after": 180,
+      "cells_modified": 3,
+      "reversible": true,
+      "details": null
+    }
+  ],
+  "unresolved_issues": [
+    {
+      "column": "revenue",
+      "issue": "5 missing values (2.78%) preserved with 'revenue__was_missing' flag (conservative default)."
+    },
+    {
+      "column": "cost",
+      "issue": "2 missing values (1.11%) preserved with 'cost__was_missing' flag (conservative default)."
+    }
+  ],
+  "pending_decisions": [],
+  "before_after_comparison": {
+    "rows_before": 183,
+    "rows_after": 180,
+    "rows_removed": 3,
+    "columns_before": 10,
+    "columns_after": 13,
+    "indicator_columns_added": 3,
+    "missing_cells_original_cols_before": 7,
+    "missing_cells_original_cols_after": 7,
+    "duplicate_rows_before": 3,
+    "duplicate_rows_after": 0
+  },
+  "reconciliation": {
+    "validation_passed": true,
+    "checks": [
+      {
+        "check_name": "row_count_reconciliation",
+        "passed": true,
+        "expected_rows_after": 180,
+        "actual_rows_after": 180,
+        "details": "Before=183, After=180, AuditLoggedRemoved=3"
+      }
+    ]
+  },
+  "cleaned_file": "examples\\sample_outputs\\retail_demo\\data\\cleaned_retail_orders_demo.csv"
+}

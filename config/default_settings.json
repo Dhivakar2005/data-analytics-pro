@@ -1,0 +1,55 @@
+{
+  "skill_name": "data-analytics-pro",
+  "version": "1.0.0",
+  "default_mode": "complete",
+  "random_seed": 42,
+  "runtime": {
+    "large_file_threshold_mb": 50,
+    "chunk_size_rows": 50000,
+    "max_sample_rows_for_inference": 10000,
+    "max_categories_for_chart": 12,
+    "max_pairplot_columns": 6,
+    "max_unique_preview_values": 5
+  },
+  "privacy": {
+    "redact_sensitive_examples": true,
+    "sensitive_column_patterns": [
+      "ssn", "social_security", "passport", "national_id", "tax_id",
+      "password", "secret", "token", "api_key", "credit_card", "card_number",
+      "cvv", "iban", "bank_account", "email", "phone", "mobile", "address",
+      "dob", "date_of_birth", "birth_date", "ip_address", "patient_id", "mrn"
+    ],
+    "hash_identifiers_in_logs": true
+  },
+  "quality_scoring": {
+    "label": "Project-Specific Diagnostic Data Quality Score (not a universal standard)",
+    "weights": {
+      "completeness": 0.30,
+      "uniqueness": 0.20,
+      "validity_and_types": 0.25,
+      "consistency": 0.15,
+      "timeliness_or_temporal_integrity": 0.10
+    },
+    "thresholds": {
+      "excellent": 90.0,
+      "good": 75.0,
+      "fair": 60.0,
+      "poor": 0.0
+    }
+  },
+  "analytics": {
+    "alpha": 0.05,
+    "confidence_level": 0.95,
+    "min_rows_for_ml": 50,
+    "min_rows_for_timeseries": 12,
+    "test_size": 0.2,
+    "cv_folds": 5,
+    "outlier_iqr_multiplier": 1.5,
+    "outlier_zscore_threshold": 3.0,
+    "near_constant_threshold": 0.98
+  },
+  "exports": {
+    "default_formats": ["markdown", "html", "json", "csv", "png"],
+    "optional_formats": ["xlsx", "pdf"]
+  }
+}

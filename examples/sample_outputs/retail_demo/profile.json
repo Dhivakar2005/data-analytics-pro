@@ -1,0 +1,571 @@
+{
+  "table_name": "retail_orders_demo",
+  "dataset_summary": {
+    "rows": 183,
+    "columns": 10,
+    "memory_bytes": 27026,
+    "memory_mb": 0.0258,
+    "duplicate_rows": 3,
+    "duplicate_rows_pct": 1.64,
+    "total_missing_cells": 7,
+    "total_missing_pct": 0.38,
+    "constant_columns": [],
+    "near_constant_columns": []
+  },
+  "columns": {
+    "order_id": {
+      "observed_dtype": "str",
+      "semantic_type": "text",
+      "provisional_role": "free_text",
+      "non_null_count": 183,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_count": 180,
+      "cardinality_ratio": 0.9836,
+      "is_constant": false,
+      "is_near_constant": false,
+      "top_value_share": 0.0109,
+      "is_sensitive": false,
+      "example_values_safe": [
+        "ORD-1000",
+        "ORD-1001",
+        "ORD-1002",
+        "ORD-1003",
+        "ORD-1004"
+      ],
+      "categorical_summary": {
+        "top_frequencies": [
+          {
+            "value": "ORD-1000",
+            "count": 2,
+            "pct": 1.09
+          },
+          {
+            "value": "ORD-1010",
+            "count": 2,
+            "pct": 1.09
+          },
+          {
+            "value": "ORD-1025",
+            "count": 2,
+            "pct": 1.09
+          },
+          {
+            "value": "ORD-1001",
+            "count": 1,
+            "pct": 0.55
+          },
+          {
+            "value": "ORD-1002",
+            "count": 1,
+            "pct": 0.55
+          },
+          {
+            "value": "ORD-1003",
+            "count": 1,
+            "pct": 0.55
+          },
+          {
+            "value": "ORD-1004",
+            "count": 1,
+            "pct": 0.55
+          },
+          {
+            "value": "ORD-1005",
+            "count": 1,
+            "pct": 0.55
+          },
+          {
+            "value": "ORD-1006",
+            "count": 1,
+            "pct": 0.55
+          },
+          {
+            "value": "ORD-1007",
+            "count": 1,
+            "pct": 0.55
+          }
+        ],
+        "min_length": 8,
+        "max_length": 8,
+        "avg_length": 8.0,
+        "leading_trailing_whitespace_count": 0
+      }
+    },
+    "customer_id": {
+      "observed_dtype": "str",
+      "semantic_type": "categorical",
+      "provisional_role": "dimension",
+      "non_null_count": 183,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_count": 60,
+      "cardinality_ratio": 0.3279,
+      "is_constant": false,
+      "is_near_constant": false,
+      "top_value_share": 0.0219,
+      "is_sensitive": false,
+      "example_values_safe": [
+        "CUST-001",
+        "CUST-002",
+        "CUST-003",
+        "CUST-004",
+        "CUST-005"
+      ],
+      "categorical_summary": {
+        "top_frequencies": [
+          {
+            "value": "CUST-001",
+            "count": 4,
+            "pct": 2.19
+          },
+          {
+            "value": "CUST-011",
+            "count": 4,
+            "pct": 2.19
+          },
+          {
+            "value": "CUST-026",
+            "count": 4,
+            "pct": 2.19
+          },
+          {
+            "value": "CUST-002",
+            "count": 3,
+            "pct": 1.64
+          },
+          {
+            "value": "CUST-003",
+            "count": 3,
+            "pct": 1.64
+          },
+          {
+            "value": "CUST-004",
+            "count": 3,
+            "pct": 1.64
+          },
+          {
+            "value": "CUST-005",
+            "count": 3,
+            "pct": 1.64
+          },
+          {
+            "value": "CUST-006",
+            "count": 3,
+            "pct": 1.64
+          },
+          {
+            "value": "CUST-007",
+            "count": 3,
+            "pct": 1.64
+          },
+          {
+            "value": "CUST-008",
+            "count": 3,
+            "pct": 1.64
+          }
+        ],
+        "min_length": 8,
+        "max_length": 8,
+        "avg_length": 8.0,
+        "leading_trailing_whitespace_count": 0
+      }
+    },
+    "customer_email": {
+      "observed_dtype": "str",
+      "semantic_type": "categorical",
+      "provisional_role": "dimension",
+      "non_null_count": 183,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_count": 60,
+      "cardinality_ratio": 0.3279,
+      "is_constant": false,
+      "is_near_constant": false,
+      "top_value_share": 0.0219,
+      "is_sensitive": true,
+      "example_values_safe": [
+        "[REDACTED - SENSITIVE]"
+      ],
+      "categorical_summary": {
+        "top_frequencies": [
+          {
+            "value": "[REDACTED]",
+            "count": 4,
+            "pct": 2.19
+          },
+          {
+            "value": "[REDACTED]",
+            "count": 4,
+            "pct": 2.19
+          },
+          {
+            "value": "[REDACTED]",
+            "count": 4,
+            "pct": 2.19
+          },
+          {
+            "value": "[REDACTED]",
+            "count": 3,
+            "pct": 1.64
+          },
+          {
+            "value": "[REDACTED]",
+            "count": 3,
+            "pct": 1.64
+          },
+          {
+            "value": "[REDACTED]",
+            "count": 3,
+            "pct": 1.64
+          },
+          {
+            "value": "[REDACTED]",
+            "count": 3,
+            "pct": 1.64
+          },
+          {
+            "value": "[REDACTED]",
+            "count": 3,
+            "pct": 1.64
+          },
+          {
+            "value": "[REDACTED]",
+            "count": 3,
+            "pct": 1.64
+          },
+          {
+            "value": "[REDACTED]",
+            "count": 3,
+            "pct": 1.64
+          }
+        ],
+        "min_length": 22,
+        "max_length": 23,
+        "avg_length": 22.85,
+        "leading_trailing_whitespace_count": 0
+      }
+    },
+    "order_date": {
+      "observed_dtype": "str",
+      "semantic_type": "datetime_string",
+      "provisional_role": "time_index",
+      "non_null_count": 183,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_count": 180,
+      "cardinality_ratio": 0.9836,
+      "is_constant": false,
+      "is_near_constant": false,
+      "top_value_share": 0.0109,
+      "is_sensitive": false,
+      "example_values_safe": [
+        "2025-01-01",
+        "2025-01-03",
+        "2025-01-05",
+        "2025-01-07",
+        "2025-01-09"
+      ],
+      "datetime_summary": {
+        "min": "2025-01-01T00:00:00",
+        "max": "2025-12-25T00:00:00",
+        "span_days": 358,
+        "unparseable_count": 0
+      }
+    },
+    "region": {
+      "observed_dtype": "str",
+      "semantic_type": "categorical",
+      "provisional_role": "dimension",
+      "non_null_count": 183,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_count": 5,
+      "cardinality_ratio": 0.0273,
+      "is_constant": false,
+      "is_near_constant": false,
+      "top_value_share": 0.3279,
+      "is_sensitive": false,
+      "example_values_safe": [
+        "North",
+        "East",
+        "South",
+        "South",
+        "South"
+      ],
+      "categorical_summary": {
+        "top_frequencies": [
+          {
+            "value": "North",
+            "count": 60,
+            "pct": 32.79
+          },
+          {
+            "value": "South",
+            "count": 48,
+            "pct": 26.23
+          },
+          {
+            "value": "East",
+            "count": 46,
+            "pct": 25.14
+          },
+          {
+            "value": "West",
+            "count": 26,
+            "pct": 14.21
+          },
+          {
+            "value": " north ",
+            "count": 3,
+            "pct": 1.64
+          }
+        ],
+        "min_length": 4,
+        "max_length": 7,
+        "avg_length": 4.64,
+        "leading_trailing_whitespace_count": 3
+      }
+    },
+    "channel": {
+      "observed_dtype": "str",
+      "semantic_type": "categorical",
+      "provisional_role": "dimension",
+      "non_null_count": 183,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_count": 3,
+      "cardinality_ratio": 0.0164,
+      "is_constant": false,
+      "is_near_constant": false,
+      "top_value_share": 0.4754,
+      "is_sensitive": false,
+      "example_values_safe": [
+        "MobileApp",
+        "MobileApp",
+        "RetailStore",
+        "RetailStore",
+        "Web"
+      ],
+      "categorical_summary": {
+        "top_frequencies": [
+          {
+            "value": "Web",
+            "count": 87,
+            "pct": 47.54
+          },
+          {
+            "value": "MobileApp",
+            "count": 60,
+            "pct": 32.79
+          },
+          {
+            "value": "RetailStore",
+            "count": 36,
+            "pct": 19.67
+          }
+        ],
+        "min_length": 3,
+        "max_length": 11,
+        "avg_length": 6.54,
+        "leading_trailing_whitespace_count": 0
+      }
+    },
+    "units": {
+      "observed_dtype": "int64",
+      "semantic_type": "numeric",
+      "provisional_role": "measure",
+      "non_null_count": 183,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_count": 7,
+      "cardinality_ratio": 0.0383,
+      "is_constant": false,
+      "is_near_constant": false,
+      "top_value_share": 0.1803,
+      "is_sensitive": false,
+      "example_values_safe": [
+        "3",
+        "7",
+        "2",
+        "6",
+        "6"
+      ],
+      "numeric_summary": {
+        "min": 1.0,
+        "max": 7.0,
+        "mean": 4.25136612,
+        "median": 4.0,
+        "mode": 6.0,
+        "std": 1.97294497,
+        "variance": 3.89251186,
+        "q25": 3.0,
+        "q75": 6.0,
+        "iqr": 3.0,
+        "p05": 1.0,
+        "p95": 7.0,
+        "skewness": -0.12090128,
+        "kurtosis": -1.25307547,
+        "zero_count": 0,
+        "negative_count": 0
+      }
+    },
+    "revenue": {
+      "observed_dtype": "str",
+      "semantic_type": "numeric_string",
+      "provisional_role": "measure",
+      "non_null_count": 178,
+      "missing_count": 5,
+      "missing_pct": 2.73,
+      "unique_count": 174,
+      "cardinality_ratio": 0.9775,
+      "is_constant": false,
+      "is_near_constant": false,
+      "top_value_share": 0.0112,
+      "is_sensitive": false,
+      "example_values_safe": [
+        "$254.23",
+        "$208.99",
+        "$155.01",
+        "$158.49",
+        "$191.91"
+      ],
+      "categorical_summary": {
+        "top_frequencies": [
+          {
+            "value": "$254.23",
+            "count": 2,
+            "pct": 1.12
+          },
+          {
+            "value": "$221.73",
+            "count": 2,
+            "pct": 1.12
+          },
+          {
+            "value": "$187.42",
+            "count": 2,
+            "pct": 1.12
+          },
+          {
+            "value": "$235.36",
+            "count": 2,
+            "pct": 1.12
+          },
+          {
+            "value": "$208.99",
+            "count": 1,
+            "pct": 0.56
+          },
+          {
+            "value": "$155.01",
+            "count": 1,
+            "pct": 0.56
+          },
+          {
+            "value": "$158.49",
+            "count": 1,
+            "pct": 0.56
+          },
+          {
+            "value": "$191.91",
+            "count": 1,
+            "pct": 0.56
+          },
+          {
+            "value": "$92.81",
+            "count": 1,
+            "pct": 0.56
+          },
+          {
+            "value": "$274.40",
+            "count": 1,
+            "pct": 0.56
+          }
+        ],
+        "min_length": 6,
+        "max_length": 8,
+        "avg_length": 7.0,
+        "leading_trailing_whitespace_count": 0
+      }
+    },
+    "cost": {
+      "observed_dtype": "float64",
+      "semantic_type": "numeric",
+      "provisional_role": "measure",
+      "non_null_count": 181,
+      "missing_count": 2,
+      "missing_pct": 1.09,
+      "unique_count": 177,
+      "cardinality_ratio": 0.9779,
+      "is_constant": false,
+      "is_near_constant": false,
+      "top_value_share": 0.011,
+      "is_sensitive": false,
+      "example_values_safe": [
+        "126.69",
+        "132.17",
+        "91.19",
+        "82.06",
+        "105.84"
+      ],
+      "numeric_summary": {
+        "min": 60.49,
+        "max": 204.25,
+        "mean": 130.73298343,
+        "median": 129.34,
+        "mode": 103.54,
+        "std": 30.28931702,
+        "variance": 917.44272549,
+        "q25": 106.35,
+        "q75": 151.3,
+        "iqr": 44.95,
+        "p05": 84.9,
+        "p95": 182.53,
+        "skewness": 0.22885235,
+        "kurtosis": -0.51124985,
+        "zero_count": 0,
+        "negative_count": 0
+      }
+    },
+    "is_returned": {
+      "observed_dtype": "int64",
+      "semantic_type": "boolean_numeric",
+      "provisional_role": "dimension",
+      "non_null_count": 183,
+      "missing_count": 0,
+      "missing_pct": 0.0,
+      "unique_count": 2,
+      "cardinality_ratio": 0.0109,
+      "is_constant": false,
+      "is_near_constant": false,
+      "top_value_share": 0.8798,
+      "is_sensitive": false,
+      "example_values_safe": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "numeric_summary": {
+        "min": 0.0,
+        "max": 1.0,
+        "mean": 0.12021858,
+        "median": 0.0,
+        "mode": 0.0,
+        "std": 0.32610919,
+        "variance": 0.1063472,
+        "q25": 0.0,
+        "q75": 0.0,
+        "iqr": 0.0,
+        "p05": 0.0,
+        "p95": 1.0,
+        "skewness": 2.35490388,
+        "kurtosis": 3.58463084,
+        "zero_count": 161,
+        "negative_count": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,253 @@
+{
+  "runtime": {
+    "python_version": "3.12.10",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "ram_gb": 15.69,
+    "disk_free_gb": 89.66,
+    "packages": {
+      "pandas": "3.0.6",
+      "numpy": "2.5.4",
+      "pyarrow": "26.0.0",
+      "scipy": "1.18.1",
+      "sklearn": "1.9.1",
+      "duckdb": null,
+      "polars": null,
+      "openpyxl": null,
+      "xlrd": null,
+      "statsmodels": null,
+      "matplotlib": null,
+      "seaborn": null,
+      "plotly": "7.1.0",
+      "reportlab": null,
+      "jinja2": "3.1.6",
+      "pypdf": "6.21.4",
+      "docx": null,
+      "lxml": null,
+      "bs4": null,
+      "pandera": null,
+      "pytest": null,
+      "PIL": "12.3.0",
+      "charset_normalizer": "3.5.2",
+      "yaml": "6.0.3",
+      "orjson": "3.13.0"
+    },
+    "fallbacks_active": {
+      "excel_xlsx": "stdlib_ooxml_fallback",
+      "large_data": "pandas_chunked",
+      "static_charts": "pillow_raster_fallback",
+      "statistics_advanced": "scipy_numpy_fallback",
+      "pdf_export": "unavailable"
+    }
+  },
+  "files": [
+    {
+      "file_path": "D:\\03_Others\\claude-skills\\data-analytics-pro\\examples\\sample_data\\retail_orders_demo.csv",
+      "file_name": "retail_orders_demo.csv",
+      "size_bytes": 15749,
+      "sha256": "a7dd8c020266ae6fa9f6e85c0e5218bcc13bc60306fdea7eedadeaaa8dff3f9f",
+      "signature": {
+        "extension": ".csv",
+        "signature": "text_like",
+        "is_empty": false,
+        "is_binary": false
+      },
+      "encoding": "ascii",
+      "delimiter": ",",
+      "engine_used": "pandas",
+      "total_rows_observed": 183,
+      "loaded_rows": 183,
+      "is_sampled": false,
+      "malformed_rows_detected": 0,
+      "warnings": [],
+      "status": "ingested",
+      "sheets_or_tables": [
+        "main"
+      ]
+    }
+  ],
+  "tables": {
+    "retail_orders_demo": {
+      "table_name": "retail_orders_demo",
+      "rows": 183,
+      "columns_count": 10,
+      "columns": [
+        {
+          "column_name": "order_id",
+          "observed_dtype": "str",
+          "non_null_count": 183,
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "unique_count": 180,
+          "cardinality_ratio": 0.9836,
+          "semantic_type": "text",
+          "provisional_role": "free_text",
+          "provisional_unit": null,
+          "is_sensitive": false,
+          "sensitivity_reason": null
+        },
+        {
+          "column_name": "customer_id",
+          "observed_dtype": "str",
+          "non_null_count": 183,
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "unique_count": 60,
+          "cardinality_ratio": 0.3279,
+          "semantic_type": "categorical",
+          "provisional_role": "dimension",
+          "provisional_unit": null,
+          "is_sensitive": false,
+          "sensitivity_reason": null
+        },
+        {
+          "column_name": "customer_email",
+          "observed_dtype": "str",
+          "non_null_count": 183,
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "unique_count": 60,
+          "cardinality_ratio": 0.3279,
+          "semantic_type": "categorical",
+          "provisional_role": "dimension",
+          "provisional_unit": null,
+          "is_sensitive": true,
+          "sensitivity_reason": "column_name_match:email"
+        },
+        {
+          "column_name": "order_date",
+          "observed_dtype": "str",
+          "non_null_count": 183,
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "unique_count": 180,
+          "cardinality_ratio": 0.9836,
+          "semantic_type": "datetime_string",
+          "provisional_role": "time_index",
+          "provisional_unit": null,
+          "is_sensitive": false,
+          "sensitivity_reason": null
+        },
+        {
+          "column_name": "region",
+          "observed_dtype": "str",
+          "non_null_count": 183,
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "unique_count": 5,
+          "cardinality_ratio": 0.0273,
+          "semantic_type": "categorical",
+          "provisional_role": "dimension",
+          "provisional_unit": null,
+          "is_sensitive": false,
+          "sensitivity_reason": null
+        },
+        {
+          "column_name": "channel",
+          "observed_dtype": "str",
+          "non_null_count": 183,
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "unique_count": 3,
+          "cardinality_ratio": 0.0164,
+          "semantic_type": "categorical",
+          "provisional_role": "dimension",
+          "provisional_unit": null,
+          "is_sensitive": false,
+          "sensitivity_reason": null
+        },
+        {
+          "column_name": "units",
+          "observed_dtype": "int64",
+          "non_null_count": 183,
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "unique_count": 7,
+          "cardinality_ratio": 0.0383,
+          "semantic_type": "numeric",
+          "provisional_role": "measure",
+          "provisional_unit": null,
+          "is_sensitive": false,
+          "sensitivity_reason": null
+        },
+        {
+          "column_name": "revenue",
+          "observed_dtype": "str",
+          "non_null_count": 178,
+          "missing_count": 5,
+          "missing_pct": 2.73,
+          "unique_count": 174,
+          "cardinality_ratio": 0.9775,
+          "semantic_type": "numeric_string",
+          "provisional_role": "measure",
+          "provisional_unit": "currency",
+          "is_sensitive": false,
+          "sensitivity_reason": null
+        },
+        {
+          "column_name": "cost",
+          "observed_dtype": "float64",
+          "non_null_count": 181,
+          "missing_count": 2,
+          "missing_pct": 1.09,
+          "unique_count": 177,
+          "cardinality_ratio": 0.9779,
+          "semantic_type": "numeric",
+          "provisional_role": "measure",
+          "provisional_unit": "currency",
+          "is_sensitive": false,
+          "sensitivity_reason": null
+        },
+        {
+          "column_name": "is_returned",
+          "observed_dtype": "int64",
+          "non_null_count": 183,
+          "missing_count": 0,
+          "missing_pct": 0.0,
+          "unique_count": 2,
+          "cardinality_ratio": 0.0109,
+          "semantic_type": "boolean_numeric",
+          "provisional_role": "dimension",
+          "provisional_unit": null,
+          "is_sensitive": false,
+          "sensitivity_reason": null
+        }
+      ],
+      "candidate_primary_keys": [],
+      "candidate_foreign_keys": [],
+      "candidate_measures": [
+        "units",
+        "revenue",
+        "cost"
+      ],
+      "candidate_dimensions": [
+        "customer_id",
+        "customer_email",
+        "region",
+        "channel",
+        "is_returned"
+      ],
+      "time_columns": [
+        "order_date"
+      ],
+      "date_ranges": {
+        "order_date": {
+          "min": "2025-01-01T00:00:00",
+          "max": "2025-12-25T00:00:00",
+          "span_days": 358
+        }
+      },
+      "provisional_target_candidates": [
+        "revenue"
+      ],
+      "domain_inference": {
+        "inferred_domain": "e_commerce",
+        "confidence": "low",
+        "matched_signals": [
+          "order_id"
+        ],
+        "provisional": true
+      }
+    }
+  },
+  "total_tables_loaded": 1
+}

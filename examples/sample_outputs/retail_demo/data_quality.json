@@ -1,0 +1,109 @@
+{
+  "table_name": "retail_orders_demo",
+  "diagnostic_score": 99.48,
+  "rating": "excellent",
+  "score_label": "Project-Specific Diagnostic Data Quality Score (not a universal standard)",
+  "formula_description": "Weighted average of dimension scores in [0, 100]; weights normalized over applicable dimensions.",
+  "effective_weights": {
+    "completeness": 0.3,
+    "uniqueness": 0.2,
+    "validity_and_types": 0.25,
+    "consistency": 0.15,
+    "timeliness_or_temporal_integrity": 0.1
+  },
+  "dimension_scores": {
+    "completeness": 99.62,
+    "uniqueness": 98.36,
+    "validity_and_types": 100.0,
+    "consistency": 99.45,
+    "timeliness_or_temporal_integrity": 100.0
+  },
+  "timeliness_note": "Evaluated against detected date/time columns.",
+  "underlying_metrics": {
+    "rows": 183,
+    "columns": 10,
+    "missing_cells": 7,
+    "duplicate_rows": 3,
+    "invalid_cells_detected": 0,
+    "inconsistent_cells_detected": 6,
+    "temporal_anomalies_detected": 0
+  },
+  "issue_counts_by_severity": {
+    "critical": 0,
+    "high": 0,
+    "medium": 4,
+    "low": 3
+  },
+  "issues": [
+    {
+      "issue_id": "DQ-001",
+      "dimension": "completeness",
+      "severity": "low",
+      "column": "revenue",
+      "affected_count": 5,
+      "affected_pct": 2.73,
+      "evidence": "5 missing values (2.73%)",
+      "recommended_action": "Investigate missingness mechanism; apply column-specific rule or preserve missing flag."
+    },
+    {
+      "issue_id": "DQ-002",
+      "dimension": "completeness",
+      "severity": "low",
+      "column": "cost",
+      "affected_count": 2,
+      "affected_pct": 1.09,
+      "evidence": "2 missing values (1.09%)",
+      "recommended_action": "Investigate missingness mechanism; apply column-specific rule or preserve missing flag."
+    },
+    {
+      "issue_id": "DQ-003",
+      "dimension": "uniqueness",
+      "severity": "medium",
+      "column": "__row__",
+      "affected_count": 3,
+      "affected_pct": 1.64,
+      "evidence": "3 exact duplicate rows (1.64%)",
+      "recommended_action": "Verify whether duplicates represent true repeated events or ingestion/logging duplication."
+    },
+    {
+      "issue_id": "DQ-004",
+      "dimension": "consistency",
+      "severity": "medium",
+      "column": "order_date",
+      "affected_count": 2,
+      "affected_pct": 1.09,
+      "evidence": "Mixed date delimiters ('/' in 2, '-' in 181 rows).",
+      "recommended_action": "Standardize all timestamps to ISO-8601 format."
+    },
+    {
+      "issue_id": "DQ-005",
+      "dimension": "consistency",
+      "severity": "low",
+      "column": "region",
+      "affected_count": 3,
+      "affected_pct": 1.64,
+      "evidence": "3 values with leading/trailing whitespace.",
+      "recommended_action": "Trim leading/trailing whitespace safely."
+    },
+    {
+      "issue_id": "DQ-006",
+      "dimension": "consistency",
+      "severity": "medium",
+      "column": "region",
+      "affected_count": 1,
+      "affected_pct": 0.55,
+      "evidence": "1 categorical casing variant collisions (e.g., 'Sales' vs 'sales').",
+      "recommended_action": "Normalize categorical casing after verifying variants represent identical labels."
+    },
+    {
+      "issue_id": "DQ-007",
+      "dimension": "validity_and_types",
+      "severity": "medium",
+      "column": "revenue",
+      "affected_count": 178,
+      "affected_pct": 97.27,
+      "evidence": "Stored as string/object despite 100.0% numeric-like values (0 unparseable).",
+      "recommended_action": "Coerce cleanly parseable currency/numeric strings to numeric type; audit unparseable tokens."
+    }
+  ]
+}
